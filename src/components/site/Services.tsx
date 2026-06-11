@@ -11,7 +11,7 @@ export const services = [
   {
     icon: Scissors,
     name: "Corte + Barba",
-    price: "75 MZN",
+    price: "55 MZN",
     description: "Combo completo: corte moderno e barba alinhada com toalha quente.",
   },
   {
